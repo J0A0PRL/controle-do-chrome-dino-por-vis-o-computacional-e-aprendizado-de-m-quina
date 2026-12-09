@@ -1,5 +1,5 @@
 [readme.md](https://github.com/user-attachments/files/36100114/readme.md)
-# controle-do-chrome-dino-por-vis-o-computacional-e-aprendizado-de-m-quina# 🦖 Controle do Chrome Dino por Visão Computacional e Aprendizado de Máquina
+# controle-do-chrome-dino-por-vis-o-computacional-e-aprendizado-de-maquina#  Controle do Chrome Dino por Visão Computacional e Aprendizado de Máquina
 
 ![Python](https://img.shields.io/badge/Python-3.11.9-blue?logo=python&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0.10.9-0097A7?logo=google&logoColor=white)
